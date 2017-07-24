@@ -5,16 +5,17 @@ What is Napa.JS
 * ## Developer Guide
 * ## APIs
 * ## [FAQ](https://github.com/Microsoft/napajs/wiki/Napa.JS-FAQ)
+* ## Contribute
 
 # Roadmap:
 * 1.0.1 (08/01/2017)
 
 
 # Contacts
-* ## Mail list:
+* **Mail list:**
 
-* ## Discussion Group:
+* **Discussion Group:**
  
-* ## Report bugs: 
+* **Report bugs:**
 
-* ## Contribute:  
+
