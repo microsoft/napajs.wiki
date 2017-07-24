@@ -12,6 +12,6 @@ What is Napa.JS
 
 
 # Contacts
-* Join in Napa.JS user mail list:  
+* Napa.JS user mail list:  
 * Report bugs: 
 * Contribute:  
