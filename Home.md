@@ -1,5 +1,8 @@
 # Welcome to Napa.JS!
 
-### 
-### QnA
+
+### Getting started
+### FAQ
 ### Contact
+* report bugs
+* ask for help
