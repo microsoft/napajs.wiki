@@ -2,6 +2,7 @@
 What is Napa.JS
 
 # Getting started
+* ## [Architecture](https://github.com/Microsoft/napajs/wiki/Architecture)
 * ## [APIs](https://github.com/Microsoft/napajs/blob/master/docs/api/index.md)
 * ## [Writing Napa.JS modules](https://github.com/Microsoft/napajs/blob/master/docs/api/module.md)
 * ## [Node.JS compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
