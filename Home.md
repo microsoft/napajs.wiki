@@ -3,7 +3,7 @@ What is Napa.JS
 
 
 ## Getting started
-[FAQ](../FAQ)
+
 
 ## Contact
 * Report bugs
