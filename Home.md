@@ -2,13 +2,16 @@
 What is Napa.JS
 
 # Getting started
-Links to Developer Guide, API docs, and [FAQ](https://github.com/Microsoft/napajs/wiki/Napa.JS-FAQ)
+* ## Developer Guide
+* ## APIs
 
-# FAQ
+# [FAQ](https://github.com/Microsoft/napajs/wiki/Napa.JS-FAQ)
 
-# Project history
-Releases history
+# Release history
+* 1.0.1 (08/01/2017)
 
-## Contact
-* Report bugs
-* Ask for help
+
+# Contacts
+* Join in Napa.JS user mail list:  
+* Report bugs: 
+* Contribute:  
