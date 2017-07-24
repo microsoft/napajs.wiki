@@ -1,5 +1,5 @@
 # Welcome to Napa.JS!
-what is Napa.JS
+What is Napa.JS
 
 
 ## Getting started
