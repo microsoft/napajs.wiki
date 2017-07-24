@@ -3,7 +3,7 @@ What is Napa.JS
 
 
 ## Getting started
-[FAQ](../Napa.JS-FAQ)
+[FAQ](https://github.com/Microsoft/napajs/wiki/Napa.JS-FAQ)
 
 ## Contact
 * Report bugs
