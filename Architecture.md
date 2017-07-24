@@ -1,6 +1,6 @@
 In Napa.JS, all works related to multi-threading are around the concept of Zone, which is the basic unit to define policies and execute JavaScript code. A process may contain multiple zones, each consists of multiple JavaScript Workers.
 
-
+![Architecture](https://github.com/Microsoft/napajs/blob/master/docs/architecture.png)
 
 
 Within a zone, all workers are symmetrical: they load the same code, serve zone.broadcast and zone.execute in an indistinguishable way. Basically, you cannot ask a zone to execute code on a specific worker.
