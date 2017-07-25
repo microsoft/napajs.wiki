@@ -1,5 +1,4 @@
 # Getting started
-* [Architecture](https://github.com/Microsoft/napajs/wiki/Architecture)
 * [Introduction](./intro)
 * [APIs](https://github.com/Microsoft/napajs/blob/master/docs/api/index.md)
 * [Node.JS compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
