@@ -1,5 +1,5 @@
 # Getting started
-* [Introduction](./intro)
+* [Introduction](./introduction)
 * [APIs](https://github.com/Microsoft/napajs/blob/master/docs/api/index.md)
 * [Node.JS compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
 * [Benchmark](https://github.com/Microsoft/napajs/blob/master/benchmark/README.md)
