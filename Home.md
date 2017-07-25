@@ -1,26 +1,33 @@
-# Welcome to Napa.JS!
-What is Napa.JS
-
 # Getting started
-* ## [Architecture](https://github.com/Microsoft/napajs/wiki/Architecture)
-* ## [Design docs](https://github.com/Microsoft/napajs/docs/design/index.md)
-* ## [APIs](https://github.com/Microsoft/napajs/blob/master/docs/api/index.md)
-* ## [Writing Napa.JS modules](https://github.com/Microsoft/napajs/blob/master/docs/api/module.md)
-* ## [Embedder's guide](https://github.com/Microsoft/napajs/docs/embedder/index.md)
-* ## [Node.JS compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
-* ## [FAQ](https://github.com/Microsoft/napajs/wiki/Napa.JS-FAQ)
-* ## [Contribute](https://github.com/Microsoft/napajs/wiki/contribute)
+* [Architecture](https://github.com/Microsoft/napajs/wiki/Architecture)
+* [Introduction](./intro)
+* [APIs](https://github.com/Microsoft/napajs/blob/master/docs/api/index.md)
+* [Node.JS compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
+* [Benchmark](https://github.com/Microsoft/napajs/blob/master/benchmark/README.md)
+
+# Tutorials
+* [Estimate PI in parallel]()
+* [Recursive Fibonacci]()
+* [Max sub-matrix of 1s in parallel]()
+
+# Advanced topics
+* [Module development](./module/index)
+* [Embedder's guide](./embedder/index)
 
 # Roadmap
-* Future
-* Release history
+* [Release history](https://github.com/Microsoft/napajs/blob/master/CHANGE.md)
+* [Future plan]
 
+# Contribute
+You can contribute to Napa.js in following ways:
+
+* [Report issues](https://github.com/Microsoft/napajs/issues) and help us verify fixes as they are checked in.
+* Review the [source code changes](https://github.com/Microsoft/napajs/pulls).
+* Contribute bug fixes.
+
+This project has adopted the Microsoft Open Source Code of Conduct. For more information see the Code of Conduct FAQ or contact opencode@microsoft.com with any additional questions or comments.
+
+# [FAQ](https://github.com/Microsoft/napajs/wiki/Napa.JS-FAQ)
 
 # Contacts
-* **Mail list:**
-
-* **Discussion Group:**
- 
-* **Report bugs:**
-
-
+[Mailing list](https://groups.google.com/forum/#!forum/napajs)
