@@ -1,4 +1,4 @@
-# Napa.JS FAQ
+# Napa.js FAQ
 
 * Q:   
   A:
