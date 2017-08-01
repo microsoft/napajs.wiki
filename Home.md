@@ -10,7 +10,7 @@
 * [Max sub-matrix of 1s in parallel]()
 
 # Advanced topics
-* [Build 'napajs' from source](./build-from-source)
+* [Build 'napajs' from source](./build-'napajs'-from-source)
 * [Module development](./module/index)
 * [Embedder's guide](./embedder/index)
 
