@@ -5,9 +5,9 @@
 * [Benchmark](https://github.com/Microsoft/napajs/blob/master/benchmark/README.md)
 
 # Tutorials
-* [Estimate PI in parallel]()
-* [Recursive Fibonacci]()
-* [Max sub-matrix of 1s in parallel]()
+* [Estimate PI in parallel](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/estimate-pi-in-parallel)
+* [Recursive Fibonacci](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/recursive-fibonacci)
+* [Max square sub-matrix of all 1s](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/max-square-sub-matrix)
 
 # Advanced topics
 * [Build Napa.js from source](./build-napa.js-from-source)
@@ -16,7 +16,7 @@
 
 # Roadmap
 * [Release history](./release-history)
-* [Future plan](./future-plan)
+* [Roadmap](./roadmap)
 
 # Contribute
 You can contribute to Napa.js in following ways:
