@@ -15,8 +15,8 @@
 * [Embedder's guide](./embedder/index)
 
 # Roadmap
-* [Release history](./release/change-history.md)
-* [Future plan]
+* [Release history](./release-history.md)
+* [Future plan](./future-plan.md)
 
 # Contribute
 You can contribute to Napa.js in following ways:
