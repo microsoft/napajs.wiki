@@ -15,7 +15,7 @@
 * [Embedder's guide](./embedder/index)
 
 # Roadmap
-* [Release history](https://github.com/Microsoft/napajs/blob/master/CHANGE.md)
+* [Release history](./release/change-history.md)
 * [Future plan]
 
 # Contribute
