@@ -1,4 +1,4 @@
-We will focus on following areas in next a couple of months:
+We will focus on following areas in next couple of months:
 - Installation
   - Support pre-gyp on tested OS/Node versions to easier consumption
   - More support for embed scenario
