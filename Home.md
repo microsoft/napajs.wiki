@@ -3,7 +3,7 @@
 # Getting started
 * [Introduction](./introduction)
 * [APIs](https://github.com/Microsoft/napajs/blob/master/docs/api/index.md)
-* [Node.JS compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
+* [Node.js compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
 * [Benchmark](https://github.com/Microsoft/napajs/blob/master/benchmark/README.md)
 
 # Tutorials
@@ -13,8 +13,8 @@
 
 # Advanced topics
 * [Build Napa.js from source](./build-napa.js-from-source)
-* [Module development](./module/index)
-* [Embedder's guide](./embedder/index)
+* [Module development](https://github.com/Microsoft/napajs/blob/master/docs/api/module.md)
+* [Embedder's guide]()
 
 # Roadmap
 * [Release history](./release-history)
