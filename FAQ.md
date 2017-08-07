@@ -29,6 +29,6 @@ A: Yes and No. Napa.js support modules in the same way as Node.js does, but at p
 ### <a name="access-variable-across-threads"></a> Q: Can I access variables from different JavaScript thread?
 A: In JavaScript, each thread has its own heap, so you cannot access variable from different JavaScript thread. But, there are two ways you can communicate between JavaScript threads.
 1) [Passing](https://github.com/Microsoft/napajs/blob/master/docs/api/zone.md#execute-by-name) object by arguments during `execute` and `broadcast`
-2) [Sharing](https://github.com/Microsoft/napajs/blob/master/docs/api/store.md#intro) objects in `store`
+2) [Sharing](https://github.com/Microsoft/napajs/blob/master/docs/api/store.md#intro) objects via `store` API
 
 ## <a name="design"></a> Design considerations
