@@ -24,7 +24,7 @@ A:
 
 ## <a name="functionality"></a> Functionality
 ### <a name="use-node-module"></a>Q: Can I run Node.js modules within Napa.js?
-A: Yes and No. Napa.js support modules in the same way as Node.js does, but at present Napa.js doesn't support all Node.js built-in and core modules. If the module you want to use directly or indirectly depend on them, then you cannot use it.
+A: Yes and No. Napa.js support modules in the same way as Node.js does, but at present Napa.js doesn't support all Node.js built-in and core modules. If the module you want to use doesn't depend (directly or indirectly) on them, then you can use it, otherwise you cannot.
 
 ### <a name="access-variable-across-threads"></a> Q: Can I access variables from different JavaScript thread?
 A: In JavaScript, each thread has its own heap, so you cannot access variable from different JavaScript thread. But, there are two ways you can communicate between JavaScript threads.
