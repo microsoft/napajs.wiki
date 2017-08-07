@@ -1,6 +1,5 @@
 - [FAQ](./FAQ)
 - Getting started
-   - [Why Napa.js](./why-napa.js)
    - [Introduction](./introduction)
    - [APIs](https://github.com/Microsoft/napajs/blob/master/docs/api/index.md)
    - [Node.JS compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
