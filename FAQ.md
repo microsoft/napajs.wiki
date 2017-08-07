@@ -11,7 +11,11 @@
 
 ## <a name="general"></a> General
 ### <a name="why"></a> Q: Why Napa.js? When should I use it?
-A: Here is a [longer version](why-napa-js). In short:
+A: Here is a [longer version](Why-Napa.js). In short, Napa.js provides a multi-threaded JavaScript programming model that enables developers to write computation heavy code in JavaScript, without blocking Node event loop.
+
+You should use it when:
+- CPU bound server logic that may block Node event loop
+- Complex workflow that may involve parallel execution of JavaScript code
 
 ## <a name="install"></a> Installation
 ### <a name="windows"></a>Windows
