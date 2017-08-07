@@ -11,8 +11,8 @@
 
 ## <a name="general"></a> General
 ### <a name="why"></a> Q: Why Napa.js? When should I use it?
-A:
- 
+A: Here is a [longer version](why-napa-js). In short:
+
 ## <a name="install"></a> Installation
 ### <a name="windows"></a>Windows
 #### <a name="vs-installed"></a>Q: I have Visual Studio 2015/2017 installed, why did `npm install napajs` fail with following message: ""
