@@ -63,6 +63,27 @@ Please refer to [`transport`](https://github.com/Microsoft/napajs/blob/master/do
 # Cross-worker Storage
 Store API is introduced as a necessary complement of sharing `transportable` types across JavaScript workers, on top of passing objects via arguments. During `store.set`, values marshalled into JSON and stored in process heap, so all threads can access it, and unmarshalled while users retrieve them via `store.get`.
 
+Following code demonstrates object sharing using store:
+```js
+var napa = require('napajs');
+
+var zone = napa.zone.create('zone1');
+var store = napa.store.create('store1');
+
+// Set 'key1' in node.
+store.set('key1', { 
+    a: 1, 
+    b: "2", 
+    c: napa.memory.crtAllocator      // transportable complex type.
+};
+
+// Get 'key1' in another thread.
+zone.execute(() => {
+    var store = global.napa.store.get('store1');
+    console.log(store.get('key1'));
+});
+```
+
 Though very convenient, it's not recommended to use store to pass values within a transaction or request, since its overhead is more than passing objects by arguments (there are extra locking, etc.). Besides, developers have the obligation to delete the key after usage, while it's automatically managed by reference counting in passing arguments.
 
 Please refer to [`store`](https://github.com/Microsoft/napajs/blob/master/docs/api/store.md) API for details.
