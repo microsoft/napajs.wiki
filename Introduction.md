@@ -1,4 +1,4 @@
-Following concepts are essential to understand how Napa.js works.
+This article introduces concepts that are essential to understand how Napa.js works. You may want to read [this post](./why-napa.js) on its value proposition.
 
 # Zone
 In Napa.js, all works related to multi-threading are around the concept of Zone, which is the basic unit to define policies and execute JavaScript code. A process may contain multiple zones, each consists of multiple JavaScript Workers.
@@ -10,9 +10,38 @@ Workers across different zones are asymmetrical: they may load different code, o
 
 There are 2 types of zone:
 * **Napa zone** - zone consists of Napa.js managed JavaScript workers (V8 isolates). Can be multiple, each may contain multiple workers. Workers in Napa zone support partial Node.JS APIs.
-* **Node zone** - a 'virtual' zone which exposes Node.js eventloop, has access to full Node.js capabilities.
+* **Node zone** - a 'virtual' zone which exposes Node.js event loop, has access to full Node.js capabilities.
 
 This complex enables you to use Napa zone for heavy-lifting work, and Node zone for IO. Node zone also compensates Napa zone on its incomplete support of Node APIs.
+
+Following code creates a Napa zone with 8 workers:
+```js
+var napa = require('napajs');
+var zone = napa.zone.create('sample-zone', { workers: 8 });
+```
+Following code accesses the Node zone:
+```js
+var zone = napa.zone.node;
+```
+Two operations can be performed on zones:
+ 1) **Broadcast** - run code that changes worker state on all workers, returning a promise for pending operation. Through the promise, we can only know if operation succeed or failed. Usually we use `broadcast` to bootstrap application, pre-cache objects, or change application settings.
+ 2) **Execute** - run code that doesn't change worker state on an arbitrary worker, returning a promise of getting the result. Execute is designed for doing the real work.
+
+Zone operations are on a basis of first-come-first-serve, while `broadcast` takes higher priority over `execute`.
+
+Following code demonstrated how `broadcast` and `execute` collaborate to complete a simple task:
+```js
+function foo() {
+   console.log('hi');
+}
+
+// This setups function definition of foo in all workers in the zone.
+zone.broadcast(foo.toString());
+
+// This execute function foo on an arbitrary worker.
+zone.execute(() => { global.foo() });
+```
+Please refer to [`zone`](https://github.com/Microsoft/napajs/blob/master/docs/api/zone.md) API for details.
 
 # Transporting JavaScript values
 
@@ -29,7 +58,11 @@ Transportable types are:
 - Array or plain JavaScript object that is composite pattern of above.
 - Single JavaScript value *undefined*
 
+Please refer to [`transport`](https://github.com/Microsoft/napajs/blob/master/docs/api/transport.md) API for details.
+
 # Cross-worker Storage
 Store API is introduced as a necessary complement of sharing `transportable` types across JavaScript workers, on top of passing objects via arguments. During `store.set`, values marshalled into JSON and stored in process heap, so all threads can access it, and unmarshalled while users retrieve them via `store.get`.
 
 Though very convenient, it's not recommended to use store to pass values within a transaction or request, since its overhead is more than passing objects by arguments (there are extra locking, etc.). Besides, developers have the obligation to delete the key after usage, while it's automatically managed by reference counting in passing arguments.
+
+Please refer to [`store`](https://github.com/Microsoft/napajs/blob/master/docs/api/store.md) API for details.
