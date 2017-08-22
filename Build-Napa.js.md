@@ -1,4 +1,4 @@
-You may want to build and test 'napajs' from source code, this is especially helpful when you have a combination of OS/compiler/Node version that is not explicitly mentioned as supported. 
+You may want to build and test 'napajs' from source code, this is especially helpful when you have a combination of OS/compiler/Node version that is not explicitly mentioned as supported. see [supported pre-build platforms](https://github.com/Microsoft/napajs/wiki/Supported-pre-build-platforms). 
 
 # 1. Install prerequisites
 * Install C++ compilers that support C++14:
