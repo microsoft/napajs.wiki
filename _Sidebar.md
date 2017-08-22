@@ -5,7 +5,7 @@
    - [Node.JS compatibility](https://github.com/Microsoft/napajs/blob/master/docs/api/node-api.md)
    - [Benchmark](https://github.com/Microsoft/napajs/blob/master/benchmark/README.md)
 - Advanced topics
-   - [Build Napa.js from source](./build-napa.js-from-source)
+   - [Build Napa.js](./build-napa.js)
    - [Module development](./module/index)
    - [Embedder's guide](./embedder/index)
 - Tutorials
