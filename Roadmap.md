@@ -1,6 +1,6 @@
 We will focus on following areas in next couple of months:
 - Installation
-  - Support pre-gyp on tested OS/Node versions to easier consumption
+  - Support pre-gyp on tested OS/Node versions for easier consumption
   - Complete support for embed scenarios
 - Co-operation between JavaScript threads
   - Polish `broadcast` and `execute` for more fluent usage
