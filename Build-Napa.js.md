@@ -1,4 +1,7 @@
-You may want to build and test 'napajs' from source code, this is especially helpful when you have a combination of OS/compiler/Node version that is not explicitly mentioned as supported. see [supported pre-build platforms](https://github.com/Microsoft/napajs/wiki/Supported-pre-build-platforms). 
+Most of the time, there is no need to build Napa.js. When consuming Napa.js via `npm install napajs`, npm will first try to download the pre-build binaries for the current platform. The following situations are when build will happen:
+* using `npm install napajs --no-fetch` to specify a force build
+* current platform is not in [supported pre-build platforms](https://github.com/Microsoft/napajs/wiki/Supported-pre-build-platforms).
+* you want to build and test 'napajs' from source code. This is especially helpful when you have a combination of OS/compiler/Node version that is not explicitly mentioned as supported. 
 
 # 1. Install prerequisites
 * Install C++ compilers that support C++14:
@@ -11,17 +14,18 @@ You may want to build and test 'napajs' from source code, this is especially hel
     * [Download or build](https://cmake.org/install/)
 * Install cmake-js: `npm install -g cmake-js`
 
-# 2. Clone the source code
-* Enter command line
-* Enter the directory that napajs will be cloned in its sub-folder named 'napajs'
-* `git clone https://github.com/Microsoft/napajs.git`
+# 2. Build
+## Build via npm install
+* Add argument **--no-fetch** to the install command: `npm install --no-fetch`
 
-# 3. Build
-Run following command at the root directory of local repo:
+## Build from source
+* Clone the source code
+  * Enter command line
+  * Enter the directory that napajs will be cloned in its sub-folder named 'napajs'
+  * `git clone https://github.com/Microsoft/napajs.git`
+* Run command `npm install --no-fetch` at the root directory of local repo.
 
-`npm install --no-fetch`
-
-# 4. Test
+# 3. Test
 Enter the root directory of local repo in command line.
 * Run test: `npm test` 
 * Run unittest: `npm run unittest`
