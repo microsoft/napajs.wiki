@@ -1,7 +1,7 @@
 We will focus on following areas in next couple of months:
 - Installation
-  - Support pre-gyp on tested OS/Node versions for easier consumption
-  - Complete support for embed scenarios
+  - [done] Support pre-gyp on tested OS/Node versions for easier consumption
+  - [active] Complete support for embed scenarios
 - Co-operation between JavaScript threads
   - Polish `broadcast` and `execute` for more fluent usage
   - Introduce `buffer` class which is transportable between threads.
@@ -17,7 +17,7 @@ We will focus on following areas in next couple of months:
 - Performance improvement
   - Thorough support on pluggable memory allocator
   - Minimize GC impact on execution latency impact 
-- Napa.js module development
+- [active] Napa.js module development
   - Package like node-gyp to aid Napa.js module development
 - Tooling
   - Debugging: Inspector
