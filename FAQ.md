@@ -34,7 +34,7 @@ A: You didn't install the latest libstdc++6 libraries. Use the following command
 ```
 sudo apt-get install libstdc++6
 ```
-
+Note: this issue only happens when you are using the pre-built binaries. You do not have to depends on libstdc++6 if you [build napajs by yourself](https://github.com/Microsoft/napajs/wiki/build-napa.js).
 
 ### <a name="windows"></a>Windows
 #### <a name="vs-installed"></a>Q: I have Visual Studio 2015/2017 installed, why did `npm install napajs` fail with following message: ""
