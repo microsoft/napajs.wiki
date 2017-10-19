@@ -18,6 +18,24 @@ You should use it when:
 - Complex workflow that may involve parallel execution of JavaScript code
 
 ## <a name="install"></a> Installation
+### <a name="linux"></a>Linux
+#### <a name="linux-dlopen"></a>Q: I run the command `npm install napajs`. Why it fails with following message: 
+> module.js:597  
+> return process.dlopen(module, path._makeLong(filename));  
+>                ^  
+> Error: libnapa.so: cannot open shared object file: No such file or directory
+
+A: It's a known issue in Napajs v0.1.13. Please refer to [Issue #80](https://github.com/Microsoft/napajs/issues/80) for workaround and updates.
+
+#### <a name="linux-glibcxx"></a>Q: I run the command `npm install napajs`. Why it fails with following message: 
+> /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version `GLIBCXX_3.4.22' not found
+
+A: You didn't install the latest libstdc++6 libraries. Use the following command to install:
+```
+sudo apt-get install libstdc++6
+```
+
+
 ### <a name="windows"></a>Windows
 #### <a name="vs-installed"></a>Q: I have Visual Studio 2015/2017 installed, why did `npm install napajs` fail with following message: ""
 A:
