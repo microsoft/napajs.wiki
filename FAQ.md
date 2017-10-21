@@ -1,6 +1,7 @@
 # Table of Contents
 - [General](#general)
   - [Why Napa.js? When should I use it?](#why)
+  - [What's the long term goal of Napa.js? How does it get along with Node.js?](#long-term)
 - [Installation](#install)
   - [Windows](#windows)
     - [I have Visual Studio 2015/2017 installed, why did `npm install napajs` fail?](#vs-installed)
@@ -16,6 +17,15 @@ A: Here is a [longer version](Why-Napa.js). In short, Napa.js provides a multi-t
 You should use it when:
 - CPU bound logic that may block Node event loop
 - Complex workflow that may involve parallel execution of JavaScript code
+
+### <a name="long-term"></a> Q: What's the long term goal of Napa.js? How does it get along with Node.js?
+A: Though JavaScript is already awesome without multi-threading today, we thought it could be even better if a wide spectrum of usage which are CPU bound can be supported, even thrive in JavaScript world. Napa.js is an experiment to this quest, simply because we have [these](https://github.com/Microsoft/napajs/wiki/Why-Napa.js#requirement) requirements and cannot be satisfied with existing solutions. There are lots of challenges, from API (how to expose multi-threading capability carefully without messing up single-thread simplicity of JavaScript) to performance (how to deal with message passing, and shared memory with minimum overhead). Through a 2-year journey, our usage in Bing confirmed this pattern actually worked. And we were glad to graduate Napa.js to the public. There is still a lot to do, our [roadmap](https://github.com/Microsoft/napajs/wiki/roadmap) reveals some of these.
+
+A relevant question is, how does Napa.js get along with Node.js? Since it's a runtime that builds from scratch, which can run without dependency on Node.js, also supporting modules in Node's way, does it make Napa.js a competitor of Node.js? 
+
+A short answer is **No**. We loved and benefited from Node.js so much, and appreciated its idea and ecosystem that makes building backend system much easier. With this consideration, instead of distributing Napa.js as a separate runtime, we distribute Napa.js as a node module. It's harder, we admit, since we have to take care of multiple Node versions, but it's healthier for the ecosystem. Also Napa.js is focusing on computational scenarios, so many core modules in Node like `http` are not supported by Napa. We take an approach to support core modules from Node only when it's absolutely necessary, either because they are also important to support computational scenarios, or they are widely used, that many cornerstone modules from NPM cannot run without. We will learn and see. Also, please bear in mind that how you use Napa.js might change the path. 
+
+To make Napa.js usable before supporting many Node modules, we introduced the concept of [Node zone](https://github.com/Microsoft/napajs/wiki/Introduction#node-zone), through which you can offload IO work or any code depending on modules that Napa.js doesn't support to Node event loop.
 
 ## <a name="install"></a> Installation
 ### <a name="linux"></a>Linux
@@ -35,10 +45,6 @@ A: You didn't install the latest libstdc++6 libraries. Use the following command
 sudo apt-get install libstdc++6
 ```
 Note: this issue only happens when you are using the pre-built binaries. You do not have to depends on libstdc++6 if you [build napajs by yourself](https://github.com/Microsoft/napajs/wiki/build-napa.js).
-
-### <a name="windows"></a>Windows
-#### <a name="vs-installed"></a>Q: I have Visual Studio 2015/2017 installed, why did `npm install napajs` fail with following message: ""
-A:
 
 ## <a name="functionality"></a> Functionality
 ### <a name="use-node-module"></a>Q: Can I run Node.js modules within Napa.js?
