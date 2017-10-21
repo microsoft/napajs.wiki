@@ -9,8 +9,8 @@ Within a zone, all workers are symmetrical: they load the same code, serve `broa
 Workers across different zones are asymmetrical: they may load different code, or load the same code but reinforce different policies, like heap size, security settings, etc. Applications may need multiple zones for work loads of different purposes or different policies. 
 
 There are 2 types of zone:
-* **Napa zone** - zone consists of Napa.js managed JavaScript workers (V8 isolates). Can be multiple, each may contain multiple workers. Workers in Napa zone support partial Node.JS APIs.
-* **Node zone** - a 'virtual' zone which exposes Node.js event loop, has access to full Node.js capabilities.
+* <a name="napa-zone"></a>**Napa zone** - zone consists of Napa.js managed JavaScript workers (V8 isolates). Can be multiple, each may contain multiple workers. Workers in Napa zone support partial Node.JS APIs.
+* <a name="node-zone"></a>**Node zone** - a 'virtual' zone which exposes Node.js event loop, has access to full Node.js capabilities.
 
 This complex enables you to use Napa zone for heavy-lifting work, and Node zone for IO. Node zone also compensates Napa zone on its incomplete support of Node APIs.
 
