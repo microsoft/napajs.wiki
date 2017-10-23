@@ -43,8 +43,10 @@ A: It's a known issue in Napajs v0.1.13. Please refer to [Issue #80](https://git
 
 A: You didn't install the latest libstdc++6 libraries. Use the following command to install:
 ```
-sudo apt-get install libstdc++6
+sudo apt-get upgrade libstdc++6
 ```
+(See [this post](https://stackoverflow.com/questions/43070900/version-glibcxx-3-4-22-not-found) for more details)
+
 Note: this issue only happens when you are using the pre-built binaries. You do not have to depends on libstdc++6 if you [build napajs by yourself](https://github.com/Microsoft/napajs/wiki/build-napa.js).
 
 ## <a name="functionality"></a> Functionality
