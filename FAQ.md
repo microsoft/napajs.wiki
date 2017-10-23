@@ -30,24 +30,17 @@ To make Napa.js usable before supporting many Node modules, we introduced the co
 
 ## <a name="install"></a> Installation
 ### <a name="linux"></a>Linux
-#### <a name="linux-dlopen"></a>Q: I run the command `npm install napajs`. Why it fails with following message: 
-> module.js:597  
-> return process.dlopen(module, path._makeLong(filename));  
->                ^  
-> Error: libnapa.so: cannot open shared object file: No such file or directory
-
-A: It's a known issue in Napajs v0.1.13. Please refer to [Issue #80](https://github.com/Microsoft/napajs/issues/80) for workaround and updates.
 
 #### <a name="linux-glibcxx"></a>Q: I run the command `npm install napajs`. Why it fails with following message: 
 > /usr/lib/x86_64-linux-gnu/libstdc++.so.6: version `GLIBCXX_3.4.22' not found
 
-A: You didn't install the latest libstdc++6 libraries. Use the following command to install:
-```
-sudo apt-get upgrade libstdc++6
-```
-(See [this post](https://stackoverflow.com/questions/43070900/version-glibcxx-3-4-22-not-found) for more details)
-
-Note: this issue only happens when you are using the pre-built binaries. You do not have to depends on libstdc++6 if you [build napajs by yourself](https://github.com/Microsoft/napajs/wiki/build-napa.js).
+A: You didn't install the latest libstdc++6 libraries. This happens because the pre-built binaries are built by G++6. You have 2 choice - 
+  1. Install the latest libstdc++6 libraries. Use the following command to install:
+     ```
+     sudo apt-get upgrade libstdc++6
+     ```
+     (See [this post](https://stackoverflow.com/questions/43070900/version-glibcxx-3-4-22-not-found) for more details)
+  2. [build napajs by yourself](https://github.com/Microsoft/napajs/wiki/build-napa.js).
 
 ## <a name="functionality"></a> Functionality
 ### <a name="use-node-module"></a>Q: Can I run Node.js modules within Napa.js?
