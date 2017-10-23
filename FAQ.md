@@ -36,11 +36,20 @@ To make Napa.js usable before supporting many Node modules, we introduced the co
 
 A: You didn't install the latest libstdc++6 libraries. This happens because the pre-built binaries are built by G++6. You have 2 choice - 
   1. Install the latest libstdc++6 libraries. Use the following command to install:
-     ```
-     sudo apt-get upgrade libstdc++6
-     ```
-     (See [this post](https://stackoverflow.com/questions/43070900/version-glibcxx-3-4-22-not-found) for more details)
-  2. [build napajs by yourself](https://github.com/Microsoft/napajs/wiki/build-napa.js).
+
+     > Firstly, install:
+     > ```
+     > sudo apt-get install libstdc++6
+     > ```
+     > This should already be installed by default, but try it anyway. If it doesn't solve it, just do the following:
+     > ```
+     > sudo add-apt-repository ppa:ubuntu-toolchain-r/test 
+     > sudo apt-get update
+     > sudo apt-get upgrade
+     > sudo apt-get dist-upgrade
+     > ```
+     (Solution from [this post](https://askubuntu.com/questions/575505/glibcxx-3-4-20-not-found-how-to-fix-this-error))
+  2. If you do not want to install/upgrade packages, you can also [build napajs by yourself](https://github.com/Microsoft/napajs/wiki/build-napa.js).
 
 ## <a name="functionality"></a> Functionality
 ### <a name="use-node-module"></a>Q: Can I run Node.js modules within Napa.js?
