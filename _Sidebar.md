@@ -7,7 +7,7 @@
 - Advanced topics
    - [Build Napa.js](./build-napa.js)
    - [Module development](https://github.com/Microsoft/napajs/blob/master/docs/api/module.md)
-   - [Embedder's guide](./embedde-guide)
+   - [Embedder's guide](./embedder-guide)
 - Tutorials
    - [Estimate PI in parallel](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/estimate-pi-in-parallel)
    - [Recursive Fibonacci](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/recursive-fibonacci)
