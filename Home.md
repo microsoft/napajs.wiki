@@ -14,7 +14,7 @@
 # Advanced topics
 * [Build Napa.js from source](./build-napa.js-from-source)
 * [Module development](https://github.com/Microsoft/napajs/blob/master/docs/api/module.md)
-* [Embedder's guide (TODO)]()
+* [Embedder's guide](./embedder-guide)
 
 # Roadmap
 * [Release history](./release-history)
