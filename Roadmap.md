@@ -1,12 +1,12 @@
 We will focus on following areas in next couple of months:
 - Installation
   - [done] Support pre-gyp on tested OS/Node versions for easier consumption
-  - [active] Complete support for embed scenarios
+  - [done] Complete support for embed scenarios
 - Co-operation between JavaScript threads
-  - Polish `broadcast` and `execute` for more fluent usage
-  - Introduce `buffer` class which is transportable between threads.
-  - Introduce `lock` class for synchronization between threads.
-  - Polish `transport`
+  - [done] Polish `broadcast` and `execute` for more fluent usage
+  - [ongoing] Introduce `buffer` class which is transportable between threads.
+  - [done] Introduce `lock` class for synchronization between threads.
+  - [ongoing] Polish `transport`
     - Make it easier to write transportable object for JavaScript class 
     - Allow pluggable transport
   - High level abstraction for workflow across JavaScript threads (maybe a separate package)
