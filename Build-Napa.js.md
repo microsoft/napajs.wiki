@@ -1,7 +1,7 @@
 Most of the time, there is no need to build Napa.js. When consuming Napa.js via `npm install napajs`, npm will first try to download the pre-build binaries for the current platform. The following situations are when build will happen:
 * using `npm install napajs --no-fetch` to specify a force build
 * current platform is not in [supported pre-build platforms](https://github.com/Microsoft/napajs/wiki/Supported-pre-build-platforms).
-* you are using other platform rather than Node.js. See [Build Napa.js for Electron]().
+* you are using other platform rather than Node.js. See [Build Napa.js for Electron](https://github.com/Microsoft/napajs/wiki/Build-Napa.js-for-Electron).
 * you want to build and test 'napajs' from source code. This is especially helpful when you have a combination of OS/compiler/Node version that is not explicitly mentioned as supported. 
 
 # 1. Install prerequisites
