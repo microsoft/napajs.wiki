@@ -8,6 +8,7 @@
 
 # Tutorials
 * [Estimate PI in parallel](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/estimate-pi-in-parallel)
+* [Parallel Quick Sort](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/parallel-quick-sort)
 * [Recursive Fibonacci](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/recursive-fibonacci)
 * [Max square sub-matrix of all 1s](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/max-square-sub-matrix)
 
