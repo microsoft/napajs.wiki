@@ -8,9 +8,10 @@
 
 # Tutorials
 * [Estimate PI in parallel](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/estimate-pi-in-parallel)
+* [Max square sub-matrix of all 1s](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/max-square-sub-matrix)
 * [Parallel Quick Sort](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/parallel-quick-sort)
 * [Recursive Fibonacci](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/recursive-fibonacci)
-* [Max square sub-matrix of all 1s](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/max-square-sub-matrix)
+* [Synchronized loading](https://github.com/Microsoft/napajs/blob/master/examples/tutorial/synchronized-loading)
 
 # Advanced topics
 * [Build Napa.js from source](./build-napa.js-from-source)
