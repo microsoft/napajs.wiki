@@ -4,7 +4,7 @@ We will focus on following areas in next couple of months:
   - [done] Complete support for embed scenarios
 - Co-operation between JavaScript threads
   - [done] Polish `broadcast` and `execute` for more fluent usage
-  - [ongoing] Introduce `buffer` class which is transportable between threads.
+  - [done] Make `SharedArrayBuffer` transportable across threads without introduce a new class of `Buffer`.
   - [done] Introduce `lock` class for synchronization between threads.
   - [ongoing] Polish `transport`
     - Make it easier to write transportable object for JavaScript class 
