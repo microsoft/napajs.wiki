@@ -7,6 +7,7 @@
 - [Functionality](#functionality)
   - [Can I require Node.js modules within Napa.js?](#use-node-module)
   - [Can I access variables from different JavaScript thread?](#access-variable-across-threads)
+  - [Can I transport a Buffer object?](#transport-buffer-object)
 - [Design considerations](#design)
 
 ## <a name="general"></a> General
@@ -59,5 +60,12 @@ A: Yes and No. Napa.js support modules in the same way as Node.js does, but at p
 A: In JavaScript, each thread has its own heap, so you cannot access variable from different JavaScript thread. But, there are two ways you can communicate between JavaScript threads.
 1) [Passing](https://github.com/Microsoft/napajs/blob/master/docs/api/zone.md#execute-by-name) object by arguments during `execute` and `broadcast`
 2) [Sharing](https://github.com/Microsoft/napajs/blob/master/docs/api/store.md#intro) objects via `store` API
+
+### <a name="transport-buffer-object"></a> Q: Can I transport a Buffer object?
+A: Currently Buffer is not supported by Napa.js ([Transportable Types List](https://github.com/Microsoft/napajs/blob/master/docs/api/transport.md#--transportable-types)). However, to transport the data in a Buffer object, we can use `Uint8Array`, which is transportable:
+```js
+var byteArray = new Uint8Array(buf.buffer, buf.offset, buf.length);
+```
+See also: https://github.com/Microsoft/napajs/issues/208
 
 ## <a name="design"></a> Design considerations
